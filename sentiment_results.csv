@@ -1,0 +1,7 @@
+text,created_at,source,url,sentiment_score,sentiment_label
+Investors are watching the quarterly results closely.,2026-11-20 00:00:00+00:00,demo-news,,0.0,neutral
+Strong product demand could support revenue growth.,2026-11-20 00:00:00+00:00,demo-social,,0.7964,positive
+Rising costs may put pressure on margins.,2026-11-21 00:00:00+00:00,demo-news,,-0.296,negative
+I am cautious until management gives clearer guidance.,2026-11-21 00:00:00+00:00,demo-social,,-0.1027,negative
+The company announced a new partnership today.,2026-11-22 00:00:00+00:00,demo-news,,0.0,neutral
+Market volatility makes short-term direction uncertain.,2026-11-22 00:00:00+00:00,demo-social,,-0.296,negative
